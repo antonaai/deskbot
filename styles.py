@@ -14,8 +14,8 @@ EXAMPLES = [
     "What's the status of order #A123?",
     "Order #A123 came broken, refund me.",
     "Refund order #Z999.",
-    "Do you sell blue widgets, and if so refund my order #A123?",
-    "What's your CEO's home address?"
+    "Do you sell blue widgets?",
+    "Can I speak with a human assistant?"
 ]
 
 CSS = """

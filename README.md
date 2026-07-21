@@ -1,5 +1,9 @@
 # Deskbot 🛎️
 
+<p align="center">
+  <img src="assets/screenshot.png" alt="Deskbot chat interface" width="600">
+</p>
+
 A customer-support chat agent for a fictional online store, built as a **hand-cranked Agent Loop** — no agent framework (no LangChain, no OpenAI Agents SDK). Just the OpenAI client and a `while` loop that lets the model call tools until it's ready to answer.
 
 The point of the project is to understand what agent frameworks do *for* you by doing it *yourself*: tool definitions, the tool-calling loop, multi-tool dispatch, conversation memory, and guardrails.
